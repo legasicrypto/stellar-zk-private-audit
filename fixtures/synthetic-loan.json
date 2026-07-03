@@ -1,0 +1,31 @@
+{
+  "loan": {
+    "localLoanId": "demo-loan-1042",
+    "walletAddress": "GDEMOUSERWALLETDOESNOTAPPEARONCHAIN000000000000000000",
+    "walletSecret": "demo-wallet-secret-not-a-real-key",
+    "vaultId": "custody-vault-demo-267",
+    "vaultSecret": "demo-vault-secret-267",
+    "depositAddress": "tb1qsyntheticdepositaddress0000000000000000000000",
+    "collateralTxHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "collateralTxSecret": "demo-collateral-tx-secret",
+    "collateralAsset": "BTC_TEST",
+    "collateralAmountAtomic": "250000000",
+    "collateralValueAtomic": "100000000000",
+    "borrowedAmountAtomic": "45000000000",
+    "auditSalt": "demo-random-salt-2026-07-03"
+  },
+  "policy": {
+    "policyId": "policy-demo-v1",
+    "institutionId": "legasi-demo-bank",
+    "version": 1,
+    "maxLtvBps": 5000
+  },
+  "kyc": {
+    "approved": true,
+    "root": "0x1111111111111111111111111111111111111111111111111111111111111111",
+    "path": [
+      "0x2222222222222222222222222222222222222222222222222222222222222222",
+      "0x3333333333333333333333333333333333333333333333333333333333333333"
+    ]
+  }
+}

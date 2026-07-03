@@ -1,0 +1,8 @@
+node_modules/
+dist/
+target/
+.cargo-home/
+contracts/*/test_snapshots/
+artifacts/
+.env
+.DS_Store
